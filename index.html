@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#103b32">
+  <meta name="description" content="2027年のNISA積立設定と家計の準備を10項目で確認。ログイン不要・無料。チェック状況はこのブラウザだけに保存します。">
+  <title>2027年 新NISA準備チェックリスト｜会社員のためお</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#checklist">チェック項目へ移動</a>
+  <header class="site-header wrap">
+    <a class="wordmark" href="https://note.com/long_whale5827" aria-label="会社員のためおのnoteへ">
+      <span class="brand-icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M16 25V12M16 18C7 18 6 9 6 9s10-2 10 9Zm0-5C16 5 26 5 26 5s1 9-10 11" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      <span>会社員のためお<span class="wordmark-sub">note読者のための無料ツール</span></span>
+    </a>
+    <a class="back-link" href="https://note.com/long_whale5827/n/na006653b1099">noteの記事に戻る</a>
+  </header>
+
+  <main class="wrap">
+    <section class="hero" aria-labelledby="page-title">
+      <p class="eyebrow"><span aria-hidden="true"></span> お金の準備から、ひとつずつ。</p>
+      <h1 id="page-title"><span class="year">2027年</span>新NISA準備<br class="mobile-break">チェックリスト</h1>
+      <p class="hero-lead">来年の積立を、無理なく続けるために。<br>家計と投資の設定を、10の項目で確認しましょう。</p>
+      <p class="audience-note">18歳以上の方の積立準備を想定しています。</p>
+      <div class="hero-tags" aria-label="ツールの特徴"><span>無料・ログイン不要</span><span>このブラウザに自動保存</span></div>
+    </section>
+
+    <div class="app-layout">
+      <aside class="progress-panel" aria-labelledby="progress-title">
+        <div class="progress-top"><h2 id="progress-title">準備の進み具合</h2><span class="year-small">2027</span></div>
+        <p class="progress-count"><strong id="completed-count">0</strong><span> / 10項目</span><span id="percentage" class="percentage">0%</span></p>
+        <div class="progress-track" role="progressbar" aria-label="チェック項目の達成率" aria-valuemin="0" aria-valuemax="10" aria-valuenow="0" aria-valuetext="10項目中0項目完了"><div id="progress-fill" class="progress-fill"></div></div>
+        <p id="progress-message" class="progress-message">できた項目から、チェックを付けてみましょう。</p>
+        <p id="save-status" class="save-status"><span aria-hidden="true">●</span> このブラウザに保存します</p>
+        <div class="actions" aria-label="チェックリストの操作">
+          <button type="button" id="copy-button" class="button button-primary"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h3"/></svg>チェックリストをコピー</button>
+          <button type="button" id="print-button" class="button button-secondary"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none"><path d="M7 9V3h10v6M7 17H4V9h16v8h-3"/><path d="M7 14h10v7H7zM16 12h1"/></svg>印刷・PDF保存</button>
+          <button type="button" id="reset-button" class="reset-button">チェックをすべてリセット</button>
+        </div>
+      </aside>
+
+      <div class="checklist-column">
+        <div class="how-to"><span class="how-to-icon" aria-hidden="true">✓</span><p>確認できたら、項目をタップ。<br><span>もう一度タップすると、チェックを外せます。</span></p></div>
+        <noscript><p class="notice notice-warning">チェックや保存機能を使うには、ブラウザでJavaScriptを有効にしてください。</p></noscript>
+        <div id="checklist" tabindex="-1"></div>
+        <section id="celebration" class="celebration" aria-labelledby="celebration-title" hidden>
+          <div class="celebration-symbol" aria-hidden="true">✦</div>
+          <div><p class="eyebrow">ALL CHECKED</p><h2 id="celebration-title">10項目の確認、おつかれさまでした！</h2><p>2027年の準備がひと区切り。<br>家計や予定が変わったら、また見直してみてください。</p></div>
+        </section>
+        <section class="gentle-note" aria-labelledby="gentle-note-title"><h2 id="gentle-note-title">全部チェックすることが、ゴールではありません。</h2><p>投資を急ぐ必要はありません。積立額や追加投資は0円という判断もできます。生活費や近く使うお金を優先し、自分のペースで確認してください。</p></section>
+      </div>
+    </div>
+
+    <section class="information" aria-labelledby="about-title">
+      <h2 id="about-title">使う前に知っておきたいこと</h2>
+      <details><summary>チェック状況の保存について</summary><p>チェック状況だけを、お使いのブラウザのlocalStorageに保存します。氏名・年収・資産額などの入力欄はなく、チェック状況を外部へ送信しません。別の端末やブラウザとは共有されません。プライベートモード、保存の制限、閲覧データの削除などで保存できなかったり、消えたりする場合があります。GitHub Pagesによる配信では、GitHubがセキュリティ目的で訪問者のIPアドレスを記録・保存します。</p></details>
+      <details><summary>印刷・PDF保存、コピーの使い方</summary><p>「印刷・PDF保存」を押すと印刷画面が開きます。PDFにする場合は、印刷先で「PDFに保存」などを選んでください。端末によって表示や手順は異なります。「コピー」では、チェック状態を含むテキストをコピーできます。自動コピーができない場合は、表示されたテキストを選択してコピーしてください。</p></details>
+      <details><summary>NISAの制度・設定期限について</summary><p>このツールは18歳以上の方の準備確認用で、投資の適否を判定するものではありません。チェックを付けても、証券会社の設定や注文は実行されません。未成年向けの制度確認・計算は対象外です。NISAの対象商品、注文・受渡日、クレジットカード積立の締切は、金融機関や商品によって異なります。最新の制度は金融庁、具体的な設定は利用先の公式案内で確認してください。</p><p class="source-links"><a href="https://www.fsa.go.jp/policy/nisa2/know/">金融庁「NISAを知る」</a> ／ <a href="https://www.fsa.go.jp/policy/nisa2/invest/">金融庁「資産形成の基本」</a></p><p>公式情報の確認日：2026年12月3日</p></details>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap"><div><p class="footer-title">会社員のためお</p><p>暮らしに合う、お金の準備を。</p></div><a href="https://note.com/long_whale5827/n/na006653b1099">noteの記事に戻る</a></footer>
+  <p class="print-only print-source">会社員のためお「2027年 新NISA準備チェックリスト」／ note.com/long_whale5827</p>
+  <div id="status-message" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <dialog id="reset-dialog" aria-labelledby="reset-title" aria-describedby="reset-description"><div class="dialog-content"><p class="dialog-eyebrow">チェックのやり直し</p><h2 id="reset-title">すべてのチェックを外しますか？</h2><p id="reset-description">このブラウザに保存した10項目のチェック状況をリセットします。この操作は元に戻せません。</p><div class="dialog-actions"><button type="button" id="reset-cancel" class="button button-secondary" autofocus>キャンセル</button><button type="button" id="reset-confirm" class="button button-primary">リセットする</button></div></div></dialog>
+  <dialog id="copy-dialog" aria-labelledby="copy-title"><div class="dialog-content"><h2 id="copy-title">テキストを選んでコピー</h2><p>自動コピーを利用できませんでした。下の文章を長押し、または選択してコピーしてください。</p><label class="sr-only" for="copy-text">コピーするチェックリスト</label><textarea id="copy-text" rows="12" readonly></textarea><button type="button" id="copy-close" class="button button-primary">閉じる</button></div></dialog>
+</body>
+</html>
